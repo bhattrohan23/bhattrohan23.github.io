@@ -16,7 +16,7 @@ Worked as an undergraduate Learning Assistant, supporting students in physics co
 
 ## Physics Circus — UC Santa Barbara
 
-**Volunteer and Co-Leader | 2023–2026**
+**Volunteer and Co-Leader &#124; 2023–2026**
 
 The UCSB Physics Circus is a student-led outreach organization that brings hands-on physics demonstrations to K–12 students in Santa Barbara and surrounding communities.
 
