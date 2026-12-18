@@ -1,12 +1,17 @@
 ---
-layout: cv
-permalink: /cv/
+layout: page
 title: CV
+permalink: /cv/
 nav: true
 nav_order: 5
-cv_pdf: /assets/pdf/example_pdf.pdf # you can also use external links here
-cv_format: rendercv # options: rendercv, jsonresume
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
-toc:
-  sidebar: left
 ---
+
+<div class="mb-3">
+  <a href="{{ '/assets/pdf/cv.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">
+    <i class="fa-solid fa-file-pdf"></i> Download PDF
+  </a>
+</div>
+
+<object data="{{ '/assets/pdf/cv.pdf' | relative_url }}" type="application/pdf" width="100%" style="height: 85vh; min-height: 600px;">
+  <p>Your browser can't show the PDF here. <a href="{{ '/assets/pdf/cv.pdf' | relative_url }}">Open the CV</a>.</p>
+</object>
