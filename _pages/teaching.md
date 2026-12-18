@@ -20,6 +20,6 @@ Worked as an undergraduate Learning Assistant, supporting students in physics co
 
 The UCSB Physics Circus is a student-led outreach organization that brings hands-on physics demonstrations to K–12 students in Santa Barbara and surrounding communities.
 
-Since my freshman year, I have volunteered regularly at local school science nights and on-campus outreach events, engaging students ranging from elementary to high school. I have helped explain physical concepts, including electromagnetic induction and conservation of angular momentum, through interactive demonstrations adapted to different age groups.
+Since my freshman year, I have volunteered regularly at local school science nights and on-campus outreach events, engaging students ranging from toddlers at a Montessori program to local high school students. I have helped explain physical concepts, including electromagnetic induction and conservation of angular momentum, through interactive demonstrations adapted to different age groups.
 
 I also helped coordinate outreach activities alongside a graduate student co-leader.
