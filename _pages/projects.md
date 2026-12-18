@@ -6,4 +6,10 @@ nav: true
 nav_order: 3
 ---
 
-Coming soon, check back later!
+### Learning to Control a Qubit Under Partial Observations
+
+Bachelor's Honors Thesis, University of California, Santa Barbara — December 2026
+
+Advisor: Professor Bassam Bamieh
+
+Investigated how observation history and measurement geometry affect reinforcement learning control of a single qubit under stochastic disturbances. Compared memoryless and history-aware controllers, analyzed state observability using singular value decomposition and observability Gramians, and evaluated performance against full-state reinforcement learning and model predictive control.
