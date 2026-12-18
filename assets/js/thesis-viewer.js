@@ -20,10 +20,11 @@ async function render() {
     canvas.className = "thesis-page";
     container.appendChild(canvas);
     await page.render({ canvasContext: canvas.getContext("2d"), viewport }).promise;
+    if (n === 1) status.hidden = true;
   }
-  status.remove();
 }
 
 render().catch(() => {
+  status.hidden = false;
   status.textContent = "The thesis could not be loaded. Please try again later.";
 });
