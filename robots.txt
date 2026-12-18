@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://bhattrohan23.github.io/sitemap.xml
